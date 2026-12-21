@@ -1,1 +1,2 @@
-﻿aLLx.dll SHA-256: ce5cd77590d8813e1cc1063b4a51dc4388e09e88fffc857cbf50aab7226f3f3e
+aLLx.exe 4ed4eb03baa3fecb7f42e4de81451215a189ed39b4d1a3ffb7173bd1db4830bb
+wearedevs.dll ce5cd77590d8813e1cc1063b4a51dc4388e09e88fffc857cbf50aab7226f3f3e
